@@ -1,5 +1,3 @@
-// Exercício 5: Agenda
-
 class Agenda {
   compromissos: string[];
 
@@ -24,7 +22,6 @@ class Agenda {
   }
 }
 
-// Teste
 console.log("=== Exercício 5: Agenda ===");
 const agenda = new Agenda();
 agenda.listarCompromissos();

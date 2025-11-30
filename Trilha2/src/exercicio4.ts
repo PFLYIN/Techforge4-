@@ -1,7 +1,5 @@
-// Exercício 4: Temperatura
-
 class Temperatura {
-  valor: number; // em Celsius
+  valor: number;
 
   constructor(valorCelsius: number) {
     this.valor = valorCelsius;
@@ -22,7 +20,6 @@ class Temperatura {
   }
 }
 
-// Teste
 console.log("=== Exercício 4: Temperatura ===");
 const temp = new Temperatura(25);
 temp.exibirConversoes();

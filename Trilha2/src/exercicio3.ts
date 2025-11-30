@@ -1,5 +1,3 @@
-// Exercício 3: Produto
-
 class Produto {
   nome: string;
   preco: number;
@@ -23,7 +21,6 @@ class Produto {
   }
 }
 
-// Teste
 console.log("=== Exercício 3: Produto ===");
 const produto = new Produto("Notebook", 2500.00, 10);
 produto.exibirInformacoes();

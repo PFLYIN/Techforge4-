@@ -1,5 +1,3 @@
-// Exercício 2: Livro
-
 class Livro {
   titulo: string;
   autor: string;
@@ -27,7 +25,6 @@ class Livro {
   }
 }
 
-// Teste
 console.log("=== Exercício 2: Livro ===");
 const livro = new Livro("1984", "George Orwell", 328);
 livro.obterInformacoes();

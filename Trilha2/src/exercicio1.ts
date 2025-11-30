@@ -1,5 +1,3 @@
-// Exercício 1: Conta Bancária
-
 class ContaBancaria {
   titular: string;
   saldo: number;
@@ -34,7 +32,6 @@ class ContaBancaria {
   }
 }
 
-// Teste
 console.log("=== Exercício 1: Conta Bancária ===");
 const conta = new ContaBancaria("João Silva", 1000);
 conta.consultarSaldo();
